@@ -1,20 +1,20 @@
-# Hi, I'm [Your Name] 👋
+# Jack Hirotsu
 
 **Engineering Student @ UC San Diego** | [Your Focus, e.g. Mechanical Engineering / Robotics]
 
 I build [one-line pitch — e.g. "physical systems that solve real problems, from CAD to code."]
 
-📫 [your.email@ucsd.edu] · [LinkedIn](#) · [Portfolio Site](#) · [Resume](#)
+jahirotsu@ucsd.edu · [LinkedIn](#) · [Transcript](#) · [Resume](#)
 
 ---
 
-## 🚀 About Me
+## About Me
 
-I'm a [year, e.g. junior] studying [major] at UCSD, focused on [1-2 interests, e.g. "robotics and embedded systems"]. Currently [what you're learning or working on right now]. Looking for [internship / new grad roles] in [field].
+I'm a sophomore studying NanoEngineering at UCSD, focused on materials and energy engineering. Currently working on project for NanoEngineering. Looking for internship in material/energy engineering role.
 
 ---
 
-## 🌟 Featured Projects
+## Featured Projects
 
 <table>
 <tr>
@@ -22,11 +22,11 @@ I'm a [year, e.g. junior] studying [major] at UCSD, focused on [1-2 interests, e
 
 <img src="link-to-image-1" width="100%"/>
 
-**[Project Name 1](#)**
+**[Patient X AI Model](#)**
 
-[1 sentence description of what it does]
+A ML model designed to ulitize patient data to predict the probabilities of side effects for prescribed drugs to guide doctors and patients.
 
-`SolidWorks` `Python` `Arduino`
+`Python` `Excel` 
 
 [Repo](#) · [Demo](#)
 
