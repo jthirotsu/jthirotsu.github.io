@@ -62,21 +62,22 @@ A ML model designed to ulitize patient data to predict the probabilities of side
 
 ---
 
-## 🛠️ Skills
+## Skills
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
-![SolidWorks](https://img.shields.io/badge/SolidWorks-E2231A?style=for-the-badge&logo=solid&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![ROS](https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros&logoColor=white)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-E2231A?style=for-the-badge&logo=solid&logoColor=white)
+![Onshape](https://img.shields.io/badge/SolidWorks-E2231A?style=for-the-badge&logo=solid&logoColor=white)
+![ANSYS](https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros&logoColor=white)
+![KiCad](https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros&logoColor=white)
 
 *(swap/add badges at [shields.io](https://shields.io) — search "badge/[skill name]" or use their generator)*
 
 ---
 
-## 💼 Experience
+## Experience
 
 **[Job/Internship/Research Title]** — [Company/Lab] · [Dates]
 [One results-focused bullet — what you did and the impact]
@@ -86,20 +87,16 @@ A ML model designed to ulitize patient data to predict the probabilities of side
 
 ---
 
-## 🎓 Education
+## Education
 
 **University of California, San Diego**
-[Your Major] · Expected [Month Year]
+NanoEngineering · Expected June 2029
 Relevant coursework: [only if it adds signal]
 
 ---
 
-## 📂 More Projects
+## More Projects
 
 - [Project Name](#) — one-line description
 - [Project Name](#) — one-line description
 - [Project Name](#) — one-line description
-
----
-
-⭐ Thanks for stopping by! Feel free to reach out if you want to collaborate or just chat engineering.
