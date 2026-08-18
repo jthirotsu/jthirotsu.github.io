@@ -1,6 +1,6 @@
-# Hi, I'm [Your Name] 👋
+# Jack Hirotsu
 
-**Engineering Student @ UC San Diego** | [Your Focus, e.g. Mechanical Engineering / Robotics]
+**NanoEngineering Student @ UC San Diego** | Materials/Energy Focus
 
 I build [one-line pitch — e.g. "physical systems that solve real problems, from CAD to code."]
 
