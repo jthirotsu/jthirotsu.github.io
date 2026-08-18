@@ -1,6 +1,6 @@
-# Jack Hirotsu
+# Hi, I'm [Your Name] 👋
 
-**NanoEngineering Student @ UC San Diego** | Materials/Energy Focus
+**Engineering Student @ UC San Diego** | [Your Focus, e.g. Mechanical Engineering / Robotics]
 
 I build [one-line pitch — e.g. "physical systems that solve real problems, from CAD to code."]
 
@@ -16,44 +16,63 @@ I'm a [year, e.g. junior] studying [major] at UCSD, focused on [1-2 interests, e
 
 ## 🌟 Featured Projects
 
-### [Project Name 1]
-![screenshot or gif](link-to-image)
+<table>
+<tr>
+<td width="33%" valign="top">
 
-[1-2 sentence description of what it does and why it matters]
+<img src="link-to-image-1" width="100%"/>
 
-**Tools:** `SolidWorks` `Python` `Arduino`
-[🔗 Repo](#) · [▶️ Demo](#)
+**[Project Name 1](#)**
 
----
+[1 sentence description of what it does]
 
-### [Project Name 2]
-![screenshot or gif](link-to-image)
+`SolidWorks` `Python` `Arduino`
 
-[1-2 sentence description]
+[Repo](#) · [Demo](#)
 
-**Tools:** `C++` `MATLAB` `CAD`
-[🔗 Repo](#) · [▶️ Demo](#)
+</td>
+<td width="33%" valign="top">
 
----
+<img src="link-to-image-2" width="100%"/>
 
-### [Project Name 3]
-![screenshot or gif](link-to-image)
+**[Project Name 2](#)**
 
-[1-2 sentence description]
+[1 sentence description]
 
-**Tools:** `Tool` `Tool` `Tool`
-[🔗 Repo](#) · [▶️ Demo](#)
+`C++` `MATLAB` `CAD`
+
+[Repo](#) · [Demo](#)
+
+</td>
+<td width="33%" valign="top">
+
+<img src="link-to-image-3" width="100%"/>
+
+**[Project Name 3](#)**
+
+[1 sentence description]
+
+`Tool` `Tool` `Tool`
+
+[Repo](#) · [Demo](#)
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🛠️ Skills
 
-| Category | Skills |
-|---|---|
-| **Languages** | Python, C++, MATLAB |
-| **CAD / Simulation** | SolidWorks, ANSYS, Fusion 360 |
-| **Tools & Platforms** | Git, Arduino, ROS |
-| **Other** | [circuit design, machining, etc.] |
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-E2231A?style=for-the-badge&logo=solid&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![ROS](https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros&logoColor=white)
+
+*(swap/add badges at [shields.io](https://shields.io) — search "badge/[skill name]" or use their generator)*
 
 ---
 
